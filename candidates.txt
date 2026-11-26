@@ -1,0 +1,53 @@
+Candidates considered for "Rename the Planet" (one line, under 200 characters,
+funny new name + why in the same breath). Judged on: on-topic, funny idea
+(not just a pun on the real name), why earns the name via that planet's own
+traits, freshness, tightness.
+
+1. Venus is now The Ex Who Won't Move On: it spins backwards so slowly that
+   one day (243 Earth days) outlasts its whole year (225), so it just
+   replays yesterday forever.
+   -> Strong: day-longer-than-year + retrograde spin fit Venus alone.
+      Draft only; numbers in parentheses slow the joke down.
+
+2. Saturn is now The Unsinkable Bath Toy: the only planet that would float
+   in water, bobbing in a giant tub with its ice rings like a rubber duck's
+   fancy cousin.
+   -> Strong: only planet less dense than water; rings as a second lock.
+      Cute image, but "fancy cousin" feels try-hard and the line runs long.
+
+3. Uranus is now The Guy Who Fell Over And Stayed There: tipped 98 degrees
+   on its side, it rolls around the Sun instead of spinning like everyone
+   else.
+   -> Strong: 98-degree tilt fits Uranus alone, avoids the obvious joke.
+      Good slapstick, slightly less layered than the Venus line.
+
+4. Mercury is now The Raisin: it is literally shrinking as it cools,
+   wrinkling up with cliffs, and swings hundreds of degrees from day to
+   night with no atmosphere to soften it.
+   -> Decent: shrinking/wrinkling is Mercury-specific, but three traits
+      crowd one line and the laugh is thinner.
+
+5. Mars is now The Airbnb Nobody Rebooks: red dust in everything, air too
+   thin to breathe, and every visitor so far has been a robot that never
+   checked out.
+   -> Decent: rover angle is fun, but dust/thin air could be argued for
+      other rocky planets, so the why earns the name less tightly.
+
+6. Jupiter is now The Bouncer: the biggest planet in the room, with a storm
+   older than every country, turning away comets with its gravity.
+   -> Weaker: "biggest" is the obvious angle; the storm detail helps but
+      the name itself is a reach anyone would make.
+
+7. Neptune is now The Friend Who Moved Abroad: farthest from the Sun, with
+   the fastest winds in the system, screaming into the dark where nobody
+   can hear it.
+   -> Weaker: distance + wind are real traits, but the metaphor needs a
+      second beat to land and runs long.
+
+8. Earth is now Ocean With Delusions Of Land: 71 percent water, one known
+   species of tenant, and it still named itself after the dirt.
+   -> Weaker: the water/dirt mismatch is a known joke; freshness is low.
+
+Winner: candidate 1 (Venus), tightened. The ex-who-replays-yesterday idea
+carries the laugh, and both halves of the why (spins backwards, day outlasts
+year) are true of Venus and no other planet. Final wording is in main.ts.
